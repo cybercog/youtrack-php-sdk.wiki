@@ -1,5 +1,3 @@
-# YouTrack PHP SDK
-
 ![cog-youtrack-php-sdk](https://cloud.githubusercontent.com/assets/1849174/26231643/46fa08ba-3c59-11e7-81d6-8962c1fe90a5.png)
 
 <p align="center">
