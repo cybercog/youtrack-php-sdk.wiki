@@ -1,5 +1,5 @@
 ## Contents
 
 - [[Home|home]]
-- [[REST API Client|rest-api-client]]
+- [[YouTrack REST API Client|youtrack-rest-php]]
   - [[Client|client]]
