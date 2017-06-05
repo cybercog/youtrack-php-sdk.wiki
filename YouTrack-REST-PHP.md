@@ -1,5 +1,3 @@
-# YouTrack REST PHP
-
 ![cog-youtrack-rest-php](https://cloud.githubusercontent.com/assets/1849174/26024854/65d76766-37e3-11e7-82ba-e386c9625894.png)
 
 <p align="center">
