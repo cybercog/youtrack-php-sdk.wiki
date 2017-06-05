@@ -13,3 +13,7 @@
 ## Introduction
 
 YouTrack PHP Software Development Kit provides set of tools to interact with [JetBrains YouTrack Issue Tracking and Project Management software](https://www.jetbrains.com/youtrack/).
+
+## Packages
+
+- [[YouTrack REST PHP|youtrack-rest-php]]
