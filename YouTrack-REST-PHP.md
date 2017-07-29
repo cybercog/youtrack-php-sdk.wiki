@@ -191,3 +191,17 @@ $isSuccess = $apiResponse->isSuccess();
 $apiResponse = $youtrack->get('/issue/TEST-1');
 $isRedirect = $apiResponse->isRedirect();
 ```
+
+#### Determine if HTTP response status is 4xx
+
+```php
+$apiResponse = $youtrack->get('/issue/TEST-1');
+$isRedirect = $apiResponse->isClientError();
+```
+
+#### Determine if HTTP response status is 5xx
+
+```php
+$apiResponse = $youtrack->get('/issue/TEST-1');
+$isRedirect = $apiResponse->isServerError();
+```
