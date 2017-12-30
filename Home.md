@@ -14,4 +14,4 @@ YouTrack PHP Software Development Kit provides set of tools to interact with [Je
 
 ## Packages
 
-- [[YouTrack REST PHP|youtrack-rest-php]]
+- [[PHP YouTrack REST|php-youtrack-rest]]
