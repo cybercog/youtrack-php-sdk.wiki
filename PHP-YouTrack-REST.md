@@ -35,7 +35,7 @@ $httpClient = new \Cog\YouTrack\Rest\HttpClient\GuzzleHttpClient($psrHttpClient)
 $authorizer = new \Cog\YouTrack\Rest\Authorizer\TokenAuthorizer('YOUTRACK_API_TOKEN');
 
 // Instantiate YouTrack API Client
-$youtrack = new \Cog\YouTrack\Rest\YouTrackClient($httpClient, $authorizer);
+$youtrack = new \Cog\YouTrack\Rest\Client\YouTrackClient($httpClient, $authorizer);
 ```
 
 #### Cookie authorization
@@ -56,7 +56,7 @@ $authenticator = new \Cog\YouTrack\Rest\Authenticator\CookieAuthenticator('YOUTR
 $authorizer = new \Cog\YouTrack\Rest\Authorizer\CookieAuthorizer($authenticator);
 
 // Instantiate YouTrack API Client
-$youtrack = new \Cog\YouTrack\Rest\YouTrackClient($httpClient, $authorizer);
+$youtrack = new \Cog\YouTrack\Rest\Client\YouTrackClient($httpClient, $authorizer);
 ```
 
 ### API requests
